@@ -4,20 +4,20 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 #[Fillable(['tournament_id','team_id','status',])]
 class Registration extends Model
 {
 
-    public function tournament(): HasMany
+    public function tournament(): BelongsTo
     {
-        return $this->hasMany(Tournament::class);
+        return $this->belongsTo(Tournament::class);
     }
 
-    public function teams(): HasMany
+    public function team(): BelongsTo
     {
-        return $this->hasMany(Team::class);
+        return $this->belongsTo(Team::class);
     }
     
 }
