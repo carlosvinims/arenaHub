@@ -49,4 +49,5 @@ class TournamentRuleServiceTest extends TestCase
         $this->assertEquals(25, $vencedor);
         $this->assertEquals(0, $perdedor);
     }
+    
 }
